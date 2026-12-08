@@ -1,0 +1,29 @@
+/*CREATE TABLE Student (
+    Student_ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Age INT,
+    Department VARCHAR(20),
+    CGPA DECIMAL(3,1)
+    );
+
+INSERT INTO Student (Student_ID, Name, Age, Department, CGPA)
+VALUES
+(101, 'Alice', 20, 'CSE', 8.5),
+(102, 'Bob', 21, 'ECE', 7.8),
+(103, 'Charlie', 22, 'CSE', 8.2),
+(104, 'David', 20, 'ME', 7.5);
+
+Update CGPA of students who have improved their academic performance
+update student 
+set CGPA = 9
+where Student_ID = 101;
+
+Delete a record of a student who has graduated.
+
+delete from Student 
+where Student_ID = 101*/
+
+-- Retrieve details of students from the CSE department who have a CGPA greater than 8.0.
+
+select * from Student 
+where Department = 'CSE' and  CGPA > 7.5
