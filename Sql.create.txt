@@ -21,6 +21,11 @@
     WHERE stud_id = 1;*/
 
 
+ select * from student where stud_id = 1;
+    update student 
+    set name = 'lalit'
+    where stud_id = 2;
+
 
 
 
