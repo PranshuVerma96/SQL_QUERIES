@@ -1,0 +1,39 @@
+/*CREATE TABLE StudentDetails (
+    NAME VARCHAR(50),
+    ADDRESS VARCHAR(50)
+    );
+    
+INSERT INTO StudentDetails (NAME, ADDRESS)
+VALUES
+('Harsh', 'Kolkata'),
+('Pratik', 'Delhi'),
+('Dhanraj', 'Bihar'),
+('Ram', 'Rajasthan');
+
+CREATE TABLE StudentMarks (
+    NAME VARCHAR(50),
+    MARKS INT
+    );
+    INSERT INTO StudentMarks (NAME, MARKS)
+VALUES
+('Harsh', 90),
+('Pratik', 80),
+('Dhanraj', 95),
+('Ram', 85);
+
+
+
+   CREATE VIEW MarksView3 AS
+SELECT
+    StudentDetails.NAME,
+    StudentDetails.ADDRESS,
+    StudentMarks.MARKS
+FROM StudentDetails, StudentMarks
+WHERE StudentDetails.NAME = StudentMarks.NAME;
+
+*/
+
+select* from MarksView3;
+select* from MarksView3;
+
+
