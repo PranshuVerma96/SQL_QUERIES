@@ -1,0 +1,36 @@
+/*CREATE TABLE STUDENT (
+  stud_id int PRIMARY KEY,
+  Name VARCHAR(30),
+  age int,
+  cityName  VARCHAR(30)
+  );
+  
+  INSERT INTO STUDENT VALUES
+    (1, 'Pranshu Verma', 19, 'Delhi'),
+    (2 , 'PRince Rauniyar', 20, 'G-Noida'),
+    (3 , 'Rohit', 20 ,'Sita pur'),
+    (4 , 'Dia' , 22, 'Lucknow');
+
+    
+    UPDATE STUDENT
+    SET NAME = 'Prince Rauniyar'
+    WHERE stud_id = 2;
+    
+    select * from student
+    DELETE FROM STUDENT
+    WHERE stud_id = 1;*/
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
