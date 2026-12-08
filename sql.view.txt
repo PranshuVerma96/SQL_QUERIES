@@ -1,0 +1,35 @@
+/*CREATE TABLE Student (
+    Student_ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Age INT,
+    Department VARCHAR(20),
+    CGPA DECIMAL(3,1)
+    );
+
+INSERT INTO Student (Student_ID, Name, Age, Department, CGPA)
+VALUES
+(101, 'Alice', 20, 'CSE', 8.5),
+(102, 'Bob', 21, 'ECE', 7.8),
+(103, 'Charlie', 22, 'CSE', 8.2),
+(104, 'David', 20, 'ME', 7.5);
+
+update student 
+set CGPA = 9
+where Student_ID = 101;
+
+
+delete from Student 
+where Student_ID = 101
+
+select * from Student 
+where Department = 'CSE' and  CGPA > 7.5
+
+
+create view Student1_Data as 
+select Name , Age
+from Student 
+Where Age < 22;*/
+
+select * from Student1_Data;
+
+
