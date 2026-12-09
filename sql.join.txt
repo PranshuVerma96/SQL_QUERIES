@@ -1,0 +1,47 @@
+/*CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(30)
+    );
+INSERT INTO Students VALUES
+(1, 'Rahul', 'CSE'),
+(2, 'Aman', 'IT'),
+(3, 'Priya', 'CSE'),
+(4, 'Neha', 'ECE'),
+(5, 'Rohit', 'IT');
+
+
+CREATE TABLE Marks (
+    MarkID INT PRIMARY KEY,
+    StudentID INT,
+    Subject VARCHAR(30),
+    Marks INT
+);
+
+INSERT INTO Marks VALUES
+(101, 1, 'DBMS', 85),
+(102, 2, 'DBMS', 90),
+(103, 3, 'Java', 75),
+(104, 6, 'Java', 95),
+(105, 2, 'Java', 88);
+
+ left join 
+
+
+
+select Students.StudentID , Students.name,
+Marks.Marks, Marks.Subject from students
+inner join Marks 
+on Students.StudentID = Marks. StudentID;
+
+
+
+Select Students.StudentID , Students.name ,
+Marks.marks, Marks.subject from students
+left join marks 
+on students.StudentID = Marks. StudentID;
+*/
+
+select students.StudentID , students.name,
+Marks.marks, marks.subject from students right join marks 
+on students.StudentID = Marks.studentID;
