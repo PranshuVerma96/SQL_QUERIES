@@ -1,0 +1,45 @@
+/*CREATE TABLE STUDENT (
+    Roll_No INT PRIMARY KEY,
+    Name VARCHAR(30),
+    Dept_ID INT,
+    Age INT,
+    Marks INT
+);
+INSERT INTO STUDENT VALUES
+(101, 'Rahul', 1, 20, 85),
+(102, 'Amit', 2, 22, 90),
+(103, 'Priya', 1, 21, 78),
+(104, 'Aman', 4, 23, 65),
+(105, 'Neha', NULL, 20, 95),
+(106, 'Rohit', 2, 22, 72);*
+
+CREATE TABLE DEPARTMENT (
+    Dept_ID INT PRIMARY KEY,
+    Dept_Name VARCHAR(40),
+  Location VARCHAR(30)
+  
+
+
+);
+
+INSERT INTO DEPARTMENT VALUES
+(1, 'Computer Science', 'Lucknow'),
+(2, 'Mathematics', 'Delhi'),
+(3, 'Physics', 'Mumbai'),
+(4, 'Chemistry', 'Kanpur'),
+(5, 'Biology', 'Noida');
+
+select * from student 
+left join Department
+on 
+Student.Dept_ID = Department.Dept_id;*/
+
+select * from student 
+inner join Department
+on Student.Dept_id = Department.Dept_id;
+
+
+
+
+
+
