@@ -1,0 +1,69 @@
+/*create table student (
+Roll_no int primary key,
+Name varchar(30),
+age int,
+City varchar(30),
+Marks int
+);
+
+alter table student add email varchar(20);
+update student 
+set email = 'Email';
+
+
+
+ALTER TABLE student
+MODIFY COLUMN Name VARCHAR(50);
+
+alter table student 
+rename column city to Address;
+
+alter table student 
+drop column email;
+
+insert into student values 
+(1, 'pranshu',22,'Noida',442),
+(2,'Ravi',23,'gurugram', 300),
+(3,'Mohan', 12,'luncknow',400),
+(4, 'Dia',22,'America',233),
+(5 , 'sia', 23,'Banglore',334);
+
+update student 
+set marks = 300
+where roll_no in (1,3);
+
+update student 
+set address = 'Lucknow';
+
+delete from student 
+where roll_no = 3;
+
+update student 
+set marks = marks*5;
+
+select * from student;
+
+select name , marks from student 
+order by marks  desc;
+
+select * from student 
+where marks >1400;
+
+select * from student 
+where age between 23 and 25;
+
+select * from student 
+where address = "Lucknow" or "Delhi";
+
+select count(*) from student;
+
+select avg(marks) from student;
+select max(marks) from student;
+select min (marks) from student;
+
+*/
+
+
+
+
+
